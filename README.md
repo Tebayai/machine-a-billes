@@ -16,7 +16,11 @@ Construis ta machine. Chaque rebond rapporte de l'or, et l'or sert à acheter, f
 
 ### Survie
 
-Lâche des billes et rattrape-les avec le seau pour les rejouer. Un bonus au choix à chaque vague. Plus de billes, c'est perdu.
+Lâche des billes et rattrape-les avec le seau pour les rejouer. Une vague se gagne en rattrapant assez de billes, avec un bonus au choix à chaque fois. Un événement surprise arrive toutes les 5 vagues (plateau mouvant, nuit noire, grand vent...). Plus de billes, c'est perdu.
+
+### Défis du jour
+
+Trois défis changent chaque jour et rapportent des gemmes.
 
 | | Téléphone | Ordinateur |
 |---|---|---|
@@ -42,5 +46,7 @@ Les réglages sont dans le script de `index.html` :
 - `UP` : améliorations
 - `PERK` : talents du rebirth
 - `MISSIONS` : missions du mode Infini
-- `BONUS`, `svGoal`, `svEvery` : difficulté du mode Survie
+- `BONUS`, `svGoal`, `svEvery`, `svW`, `svG` : difficulté du mode Survie
+- `EVENTS` : événements des vagues 5, 10, 15...
+- `DAILY`, `DGEM` : défis du jour et leurs récompenses
 - `SHOP`, `BOOST`, `SKINS`, `PACKS` : boutique
